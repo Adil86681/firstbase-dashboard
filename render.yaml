@@ -1,0 +1,12 @@
+services:
+  - type: web
+    runtime: node
+    name: firstbase-orders-dashboard
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: CLIENT_ID
+        sync: false
+      - key: CLIENT_SECRET
+        sync: false
